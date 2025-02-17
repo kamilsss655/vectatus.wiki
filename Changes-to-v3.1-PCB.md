@@ -8,3 +8,18 @@ Recommended changes:
   * the cost of this operation is the increase of the quiescent current of the voltage regulator from 25uA to around 0.7mA
 
 ![vectatus-pcb](https://github.com/user-attachments/assets/0548f8eb-bc15-4c3c-9a7a-9bbf7881a6eb)
+
+# Load testing
+After testing Vectatus with 55W 12V light bulb to test the limits and thermals I found out that:
+- I was able to drive this high load efficiently, the SEPIC inductor got hot first, and then MOSFET got slightly warm
+- I am still testing the safe maximum power operating conditions for these boards
+- I was a bit worried about the ceramic capacitors used and their ability to drive loads, but surprisingly they work really well
+- By rough current measurement I measured 90-95% conversion efficiency during tests (this number might be lower due to measurement error)
+- As I increased the load I burned the SEPIC output diode SS54
+  - The diode failed short because the reverse voltage of the diode must be greater than Vin+Vout in this case it was 18V in and 12V out giving 30V, the SS54 is rated at 40V, but this was enough to end the diode
+  - After this state shorted diode, causes the MOSFET to short drawing excessive amounts of current from input
+
+Given above following improvements are needed:
+- upgrade the SEPIC diode to one with higher reverse voltage rating (like SS56)
+- install resetable polyfuse on input to protect from MOSFET failing short condition
+
