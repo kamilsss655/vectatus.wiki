@@ -26,6 +26,8 @@ Given above following improvements are needed:
 # Voltage regulator tests
 I was able to cause a failure to the MCU voltage regulator circuit. By doing repetitive on-off arcing with beefy power supply the 2 ohm input resistor failed open. This resistor was there to act as a fuse and it did, but perhaps it was too sensitive.
 
+Of course after shorting the resistor I can confirm that the voltage regulator is working and was not harmed.
+
 Given above:
 - replace the 2 ohm resistor with either a ferrite bead (500mA) or 0 ohm resistor.
 
