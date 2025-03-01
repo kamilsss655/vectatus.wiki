@@ -33,4 +33,5 @@ Of course after shorting the resistor I can confirm that the voltage regulator i
 
 Given above:
 - replace the 2 ohm resistor with either a ferrite bead (500mA) or 0 ohm resistor.
+- I used 100mA polyfuse and it also works
 
