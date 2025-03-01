@@ -8,6 +8,7 @@ Recommended changes:
   * the cost of this operation is the increase of the quiescent current of the voltage regulator from 25uA to around 0.7mA
 * replace input reverse polarity protection diode with a 2A fuse/polyfuse
   * this will improve efficiency and should also protect against reverse polarity if the source is capable of providing enough current to trip the fuse
+  * note that MCU power has its own reverse polarity protection
 
 ![vectatus-pcb](https://github.com/user-attachments/assets/0548f8eb-bc15-4c3c-9a7a-9bbf7881a6eb)
 
