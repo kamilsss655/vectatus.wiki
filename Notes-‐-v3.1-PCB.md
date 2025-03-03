@@ -36,3 +36,9 @@ Given above:
 - replace the 2 ohm resistor with either a ferrite bead (500mA) or 0 ohm resistor.
 - I used 100mA polyfuse and it also works
 
+# SEPIC diode
+
+The SS54 (5A rated) used seems to be sufficient up to 2A of output current at which it gets really hot, but the thermal layout of the PCB is enough to dissipate this heat to some degree for continuous operation.
+
+If higher output currents are desired a SS1045 diode (10A rated) could be an upgrade candidate.
+
