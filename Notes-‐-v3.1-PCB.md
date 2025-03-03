@@ -40,5 +40,5 @@ Given above:
 
 The SS54 (5A rated) used seems to be sufficient up to 2A of output current at which it gets really hot, but the thermal layout of the PCB is enough to dissipate this heat to some degree for continuous operation.
 
-If higher output currents are desired a SS1045 diode (10A rated) could be an upgrade candidate.
+If higher output currents are desired a SS1045 diode (10A rated) could be an upgrade candidate (efficiency might slightly increase as well due to lower voltage drop).
 
