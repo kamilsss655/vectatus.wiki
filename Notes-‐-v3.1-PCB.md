@@ -9,6 +9,7 @@ Recommended changes:
 * replace input reverse polarity protection diode (the one next to CHARGE led) with a 2A fuse/polyfuse
   * this will improve efficiency and should also protect against reverse polarity if the source is capable of providing enough current to trip the fuse
   * note that MCU power has its own reverse polarity protection
+  * 2A polyfuse trips after a few seconds of 2.5A current and after tripping current is still around 0.7A - this is not ideal - as this can still cause issues with power source, but should protect the wiring. given the that vectatus is meant to be used as a portable, emergency power converter this fits the needs for this project. if however vectatus is meant to be used as unsupervised, standalone device then a **FAST, SINGLE USE 2A FUSE SHOULD BE USED INSTEAD** 
 
 ![vectatus-pcb](https://github.com/user-attachments/assets/0548f8eb-bc15-4c3c-9a7a-9bbf7881a6eb)
 
