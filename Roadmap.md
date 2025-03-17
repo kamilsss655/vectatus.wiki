@@ -28,3 +28,8 @@ _If you own a Vectatus board and want an update send me an email and I will prov
 # Planned
 
 * overdischarge protection - need to figure out user friendly way of disabling it, in case Vectatus is powered from variable/unstable power source
+
+# Will not be implemented
+
+* USB Power Delivery (USB PD) standard
+  * due to complexity this will not be supported
