@@ -39,4 +39,8 @@ Depending on fuse type used it might protect power source (battery, DC converter
 ## Output reverse voltage protection
 Battery connected to output with reverse polarity triggered MCU to detect overcurrent condition and enter error mode.
 It appears that that this condition could have damaged the output current sensing, as it now appears to be zero.
-Possibly caused by overvoltage to one of the ADC input pins. Needs to be investigated.
+Possibly caused by overvoltage to one of the ADC input pins.
+
+Yup, seems that pull-up protection diodes inside MCU failed short after such condition. The device still works but measured output current remains 0. Device detects it as a fault and enters error mode, disabling the output as expected.
+
+Needs investigation whether some simple countermeasure can be done. Commercial solutions (such as https://www.analog.com/en/resources/app-notes/an-171.html) are not really suitable here as they require a pass element to the output which would require another power MOSFET on the board and would reduce efficiency.
