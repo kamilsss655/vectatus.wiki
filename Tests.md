@@ -35,5 +35,8 @@ Works.
 Works.
 Device is protected from reverse voltage via input fuse. This fuse also protects against MOSFET failing short.
 Depending on fuse type used it might protect power source (battery, DC converter etc) from excessive current. Single use, non-resettable fuse is recommended if the power source needs to be protected. If device is to be used experimentally and under supervision a resettable fuse can be used, but it will not completely prevent current flow in reverse voltage scenario (I measured 0.7A with a resettable fuse).
+
 ## Output reverse voltage protection
-Need to re-test. Battery connected to output with reverse polarity triggered MCU to detect overcurrent condition and enter error mode.
+Battery connected to output with reverse polarity triggered MCU to detect overcurrent condition and enter error mode.
+It appears that that this condition could have damaged the output current sensing, as it now appears to be zero.
+Possibly caused by overvoltage to one of the ADC input pins. Needs to be investigated.
