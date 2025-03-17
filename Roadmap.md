@@ -1,4 +1,10 @@
+# Current firmware version
+Current firmware version is **v.1.0**.
+
+_If you own a Vectatus board and want an update send me an email and I will provide a binary for you._
+
 # Working
+
 * modes:
   * Idle mode
   * CV (Constant Voltage)
@@ -16,7 +22,9 @@
 * overvoltage protection on output when load is disconnected
 
 # Work in progress
+
 * MPPT mode - partially done as user can manually adjust MPPT voltage via buttons, later will have a Perturb and Observe (P&O) algorithm 
 
 # Planned
+
 * overdischarge protection - need to figure out user friendly way of disabling it, in case Vectatus is powered from variable/unstable power source
