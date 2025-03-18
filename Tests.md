@@ -1,7 +1,15 @@
 # Idle currents
+
 * Voltage regulator quiescent current: 0.7mA
 * Vectatus idle current (converter off, LEDs on): ~14mA
+
+# Operating voltage
+
+* Input minimum voltage: ~2V (indicator LED are very dim at low voltages, but the device works as intended)
+* Maximum input voltage: 20V (nothing got hot)
+
 # Efficiency tests
+
 Here are couple of efficiency tests. It appears that the higher the load, the higher the efficiency. Also lowering the switching frequency appears to increase the efficiency, at the cost of higher output voltage ripple. Currently Vectatus will auto-switch to lower switching frequency if the power output has reached its limits to get more output power. So far it works quite well.
 
 ## 30W solar cell -> LED panel
