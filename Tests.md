@@ -25,7 +25,7 @@ Here are couple of efficiency tests. It appears that the higher the load, the hi
 | IN    | OUT   |
 |-------|-------|
 | 11.95V| 8.60V |
-| 0.42A | 0.26A |
+| 0.42A | 0.46A |
 | 5.02W | 3.96W |
 
 **Efficiency: 79%**
