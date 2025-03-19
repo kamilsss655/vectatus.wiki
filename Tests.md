@@ -12,7 +12,7 @@
 
 Here are couple of efficiency tests. It appears that the higher the load, the higher the efficiency. Also changing the switching frequency appears to increase the efficiency. Currently Vectatus will auto-switch the switching frequency to get best efficiency.
 
-## 12V Power supply -> Power LED (runnning at 0.29A constant current)
+## 12V Power supply -> Power LED (run at 0.29A constant current)
 | IN    | OUT   |
 |-------|-------|
 | 12.02V| 8.40V |
@@ -21,7 +21,7 @@ Here are couple of efficiency tests. It appears that the higher the load, the hi
 
 **Efficiency: 78%**
 
-## 12V Power supply -> Power LED (runnning at 0.46A constant current)
+## 12V Power supply -> Power LED (run at 0.46A constant current)
 | IN    | OUT   |
 |-------|-------|
 | 11.95V| 8.60V |
