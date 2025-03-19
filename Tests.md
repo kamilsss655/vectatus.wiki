@@ -30,6 +30,15 @@ Here are couple of efficiency tests. It appears that the higher the load, the hi
 
 **Efficiency: 79%**
 
+## 12V Power supply -> Power LED (run at 0.89A constant current)
+| IN    | OUT   |
+|-------|-------|
+| 11.95V| 9.05V |
+| 0.84A | 0.89A |
+| 10.04W| 8.05W |
+
+**Efficiency: 80%**
+
 ## 5V power supply -> 12V light bulb
 | IN    | OUT   |
 |-------|-------|
