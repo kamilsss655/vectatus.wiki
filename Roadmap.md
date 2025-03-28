@@ -28,6 +28,7 @@ _If you own a Vectatus board and want an update send me an email and I will prov
 # Planned
 
 * overdischarge protection - need to figure out user friendly way of disabling it, in case Vectatus is powered from variable/unstable power source
+* LED voltmeter / charge % meter - displays % of battery when battery used as input and displays % charged when charging the battery using the onboard set of LEDs
 
 # Will not be implemented
 
